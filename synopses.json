@@ -1,18 +1,18 @@
 {
- "title": "UFC Fight Night — Adesanya vs. Magomedov",
- "generated": "Generated 2026-11-24  •  Model v7.0 (Moneyline + Method MC + O/U GBM)  •  50,000 sims per fight  •  all-fights mode  •  13 fights",
+ "title": "UFC Fight Night — Adesanya vs. Kopylov",
+ "generated": "Generated 2026-12-02  •  Model v7.0 (Moneyline + Method MC + O/U GBM)  •  50,000 sims per fight  •  all-fights mode  •  13 fights",
  "model": "v7.0 (Moneyline + Method MC + O/U GBM)",
  "cardList": [
   {
    "f1": "Israel Adesanya",
-   "f2": "Shara Magomedov",
+   "f2": "Roman Kopylov",
    "rounds": 5,
    "division": "Middleweight",
    "dataMode": null,
    "f1Short": "Adesanya",
-   "f1Pct": 54,
-   "f2Short": "Magomedov",
-   "f2Pct": 46
+   "f1Pct": 53,
+   "f2Short": "Kopylov",
+   "f2Pct": 47
   },
   {
    "f1": "Ian Machado Garry",
@@ -150,79 +150,79 @@
  "fights": [
   {
    "f1": "Israel Adesanya",
-   "f2": "Shara Magomedov",
+   "f2": "Roman Kopylov",
    "rounds": 5,
    "division": "Middleweight  •  all-fights",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Adesanya",
-     "f2Short": "Magomedov",
+     "f2Short": "Kopylov",
      "modelProb": {
-      "f1": 53.5,
-      "f2": 46.5
+      "f1": 53.1,
+      "f2": 46.9
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 22.8,
-       "f2": 30.5
+       "f1": 24,
+       "f2": 34.8
       },
       {
        "name": "Submission",
-       "f1": 2.2,
-       "f2": 1.9
+       "f1": 2.4,
+       "f2": 1.4
       },
       {
        "name": "Decision",
-       "f1": 28.5,
-       "f2": 14.1
+       "f1": 26.7,
+       "f2": 10.7
       }
      ],
-     "decisionPct": 42.6,
+     "decisionPct": 37.3,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 13.2
+       "pct": 16.5
       },
       {
        "r": 2,
-       "pct": 13.5
+       "pct": 15.3
       },
       {
        "r": 3,
-       "pct": 11.9
+       "pct": 12.3
       },
       {
        "r": 4,
-       "pct": 9.4
+       "pct": 9.5
       },
       {
        "r": 5,
-       "pct": 9.4
+       "pct": 9
       }
      ]
     },
     "overUnder": [
      {
       "line": 1.5,
-      "under": 19.5,
-      "over": 80.5
+      "under": 23.7,
+      "over": 76.3
      },
      {
       "line": 2.5,
-      "under": 32.6,
-      "over": 67.4
+      "under": 38,
+      "over": 62
      },
      {
       "line": 3.5,
-      "under": 43.2,
-      "over": 56.8
+      "under": 48.8,
+      "over": 51.2
      },
      {
       "line": 4.5,
-      "under": 52.6,
-      "over": 47.4
+      "under": 58.1,
+      "over": 41.9
      }
     ],
     "composites": {
@@ -231,44 +231,44 @@
       {
        "name": "Power",
        "f1": -0.38,
-       "f2": 0.05,
-       "delta": -0.42
+       "f2": 0.72,
+       "delta": -1.09
       },
       {
        "name": "Chin",
        "f1": -0.72,
-       "f2": 0.76,
-       "delta": -1.48
+       "f2": 0.53,
+       "delta": -1.24
       },
       {
        "name": "Output",
        "f1": 0.27,
-       "f2": 1.51,
-       "delta": -1.24
+       "f2": -0.3,
+       "delta": 0.57
       },
       {
        "name": "Grappling",
        "f1": -0.85,
-       "f2": -0.95,
-       "delta": 0.1
+       "f2": -0.17,
+       "delta": -0.69
       },
       {
        "name": "Wrestling Def",
        "f1": 0.44,
-       "f2": 0.51,
-       "delta": -0.07
+       "f2": 1.06,
+       "delta": -0.62
       },
       {
        "name": "Cardio",
        "f1": -0.37,
-       "f2": 0.81,
-       "delta": -1.18
+       "f2": 0.28,
+       "delta": -0.65
       },
       {
        "name": "Reach",
        "f1": 2.35,
-       "f2": -0.73,
-       "delta": 3.09
+       "f2": 0.1,
+       "delta": 2.25
       }
      ]
     },
@@ -276,39 +276,39 @@
      {
       "name": "Pressure",
       "f1": 0.51,
-      "f2": 0.72
+      "f2": 0.48
      },
      {
       "name": "Counter",
       "f1": 0.41,
-      "f2": 0.39
+      "f2": 0.57
      },
      {
       "name": "Wrestler",
       "f1": 0.38,
-      "f2": 0.34
+      "f2": 0.49
      },
      {
       "name": "Finisher",
       "f1": 0.37,
-      "f2": 0.34
+      "f2": 0.57
      },
      {
       "name": "Early-Finish Score",
       "f1": 0.17,
-      "f2": 0.27
+      "f2": 0.56
      },
      {
       "name": "Early Vulnerability",
       "f1": 0.36,
-      "f2": 0.04
+      "f2": 0.12
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
       "f1": "1.000 (325.8 min)",
-      "f2": "1.000 (97.3 min)"
+      "f2": "1.000 (150.3 min)"
      },
      {
       "name": "Decision trust",
@@ -323,63 +323,63 @@
      {
       "name": "Age factor",
       "f1": "0.868",
-      "f2": "0.988"
+      "f2": "0.935"
      },
      {
       "name": "Chin damage factor",
       "f1": "0.527",
-      "f2": "0.975"
+      "f2": "0.954"
      },
      {
       "name": "SoS multiplier",
       "f1": "1.150",
-      "f2": "1.061"
+      "f2": "1.142"
      }
     ],
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "-1.315",
-      "reads": "Toward Magomedov"
+      "value": "-0.030",
+      "reads": "Toward Kopylov"
      },
      {
       "name": "KO threat — Adesanya",
-      "value": "-0.709",
+      "value": "-0.640",
       "reads": "Below-avg"
      },
      {
-      "name": "KO threat — Magomedov",
-      "value": "+0.205",
+      "name": "KO threat — Kopylov",
+      "value": "+0.976",
       "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Adesanya",
-      "value": "-1.024",
+      "value": "-1.345",
       "reads": "Below-avg"
      },
      {
-      "name": "Sub threat — Magomedov",
-      "value": "-1.071",
+      "name": "Sub threat — Kopylov",
+      "value": "-0.399",
       "reads": "Below-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "5.0%",
+      "value": "8.9%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "95.0%",
+      "value": "91.1%",
       "reads": ""
      },
      {
       "name": "Elo (WC-specific)",
-      "value": "Adesanya 1917 (19 fts) / Magomedov 1835 (7 fts)",
-      "reads": "Δ +82"
+      "value": "Adesanya 1917 (19 fts) / Kopylov 1883 (13 fts)",
+      "reads": "Δ +34"
      },
      {
       "name": "GBM P(Adesanya wins)",
-      "value": "53.5% calibrated  (HT 14.8%)",
+      "value": "53.1% calibrated  (HT 30.7%)",
       "reads": ""
      }
     ],
@@ -388,27 +388,27 @@
       "name": "Israel Adesanya",
       "lines": [
        "37, Switch, 6'4\" / 80\" reach. Record 24-6-0.",
-       "Sample: 19 division fights, 325.8 minutes total. Career WR 68%. Layoff 240 days.",
+       "Sample: 19 division fights, 325.8 minutes total. Career WR 68%. Layoff 249 days.",
        "Recent: L vs Joe Pyfer (KO/TKO R2, 2026-03-28) | L vs Nassourdine Imavov (KO/TKO R2, 2025-02-01) | L vs Dricus Du Plessis (Submission R4, 2024-08-17)"
       ]
      },
      {
-      "name": "Shara Magomedov",
+      "name": "Roman Kopylov",
       "lines": [
-       "32, Orthodox, 6'2\" / 73\" reach. Record 17-1-0.",
-       "Sample: 7 division fights, 97.3 minutes total. Career WR 86%. Layoff 149 days.",
-       "Recent: W vs Michel Pereira (Decision R3, 2026-06-27) | W vs Marc-Andre Barriault (Decision R3, 2025-07-26) | L vs Michael Page (Decision R3, 2025-02-01)"
+       "34, Southpaw, 6'0\" / 75\" reach. Record 16-5-0.",
+       "Sample: 13 division fights, 150.3 minutes total. Career WR 62%. Layoff 60 days.",
+       "Recent: W vs Ateba Gautier (KO/TKO R1, 2026-10-03) | W vs Marco Tulio (Decision R3, 2026-05-09) | L vs Gregory Rodrigues (Decision R3, 2025-11-15)"
       ]
      }
     ],
     "matchupAnalysis": [
-     "Adesanya 53.5% in the five-round main event, the closest fight on the card. It also carries the widest split between the engines: the hand-tuned layer has Magomedov at 85.2% (Adesanya 14.8%), while Elo stays with Adesanya, 1917 on 19 middleweight fights to Magomedov's 1835 on 7, an 82-point edge. Inside the moneyline model the two biggest pushes toward Magomedov are that hand-tuned view and age (Adesanya is 37.3, the oldest man on the card; Magomedov 32.5). The pushes back toward Adesanya are the model partly giving back his four-fight losing run (it treats recent form as already priced into the hand-tuned view), Elo, and his opponent-adjusted head-strike edge.",
-     "Adesanya has lost four straight: knocked out by Joe Pyfer in round two in March, by Nassourdine Imavov in round two in February 2025, submitted by Dricus du Plessis in round four and outpointed by Sean Strickland. His chin reads -0.72 and his power -0.38; what is left is the card's longest reach (+2.35) and output +0.27. Magomedov (17-1) brings output +1.51, chin +0.76 and cardio +0.81, and he has never been stopped. He is coming off decisions over Michel Pereira in June and Marc-Andre Barriault; his only loss was a decision to Michael Page.",
-     "Magomedov by KO is the single likeliest ending at 30.5%, then Adesanya by decision 28.5% and Adesanya by KO 22.8%; Magomedov by decision 14.1%, submissions about 2% each. 42.6% go the full 25 minutes. Finish risk by round: 13.2%, 13.5%, 11.9%, 9.4%, 9.4%. O/U: Over 1.5 80.5%, Over 2.5 67.4%, Over 3.5 56.8%, Over 4.5 47.4%."
+     "Adesanya 53.1% in the five-round main event, the closest fight on the card. Roman Kopylov replaces Shara Magomedov on four days' notice; the model has no input for a short-notice camp or the weight cut, so this number treats it as a normally scheduled fight. The engines split again: the hand-tuned layer has Kopylov at 69.3% (Adesanya 30.7%), while Elo stays narrowly with Adesanya, 1917 on 19 middleweight fights to Kopylov's 1883 on 13, a 34-point edge. Inside the moneyline model the two biggest pushes toward Kopylov are age (Adesanya is 37.3, the oldest man on the card; Kopylov 34.6) and that hand-tuned view. The pushes back toward Adesanya are the model partly giving back his four-fight losing run, his opponent-adjusted head-strike and distance-striking edges, Elo, and reach.",
+     "Adesanya has lost four straight: knocked out by Joe Pyfer in round two in March, by Nassourdine Imavov in round two in February 2025, submitted by Dricus du Plessis in round four and outpointed by Sean Strickland. His chin reads -0.72 and his power -0.38; what is left is the card's longest reach (+2.35) and output +0.27. Kopylov (16-5, 8-0 before the UFC with seven knockouts) brings power +0.72, chin +0.53 and the card's best wrestling defence (+1.06), though his output is -0.30 and he absorbs 2.96 head strikes a minute. He has never been knocked out. He stopped Ateba Gautier in round one on October 3, two months ago, after a decision over Marco Tulio (also on this card) in May; before that he lost decisions to Gregory Rodrigues and Paulo Costa.",
+     "Kopylov by KO is the single likeliest ending at 34.8%, then Adesanya by decision 26.7% and Adesanya by KO 24.0%; Kopylov by decision 10.7%, submissions 2.4% (Adesanya) and 1.4%. 37.3% go the full 25 minutes. Finish risk by round: 16.5%, 15.3%, 12.3%, 9.5%, 9.0%. O/U: Over 1.5 76.3%, Over 2.5 62.0%, Over 3.5 51.2%, Over 4.5 41.9%."
     ],
     "synopsis": {
      "lean": "Israel Adesanya",
-     "body": "53.5%, a near coin flip. The hand-tuned layer is firmly on Magomedov (85.2%) after Adesanya's four straight losses and on age, but Elo and the opponent-adjusted striking numbers keep the former champion just ahead. Magomedov by KO (30.5%) is the likeliest single ending."
+     "body": "53.1%, a near coin flip against a four-days'-notice replacement the model cannot discount for the short camp. The hand-tuned layer is on Kopylov (69.3%) on age and Adesanya's four straight losses, but Elo, reach and the opponent-adjusted striking keep Adesanya just ahead. Kopylov by KO (34.8%) is the likeliest single ending."
     }
    }
   },
@@ -2635,7 +2635,7 @@
     ],
     "matchupAnalysis": [
      "Tulio 62.9% at middleweight, with his trust set to 1.00 by override (computed 0.82). The hand-tuned layer agrees (65.1%), and Elo is the one strong voice for Park: 1764 on 13 fights to Tulio's 1596 on 6, 168 points. Age (Park 35.7, Tulio 32.4) and the pre-UFC record (Tulio 10-1, Park 10-3) are the biggest pushes toward Tulio, then the hand-tuned view, Park's 395-day layoff and Tulio's opponent-adjusted striking.",
-     "At full trust Tulio's numbers stretch both ways: the card's best output (+2.35) and power +0.80, but a chin of -0.89 and the card's worst wrestling defence (-1.02). He has lost his last two, a decision to Roman Kopylov in May and a round-two knockout by Christian Leroy Duncan, after stopping Tresean Gore and Ihor Potieria. Park (output +0.61, wrestling defence -0.46) has gone to decision in each of his last four: losses to Ikram Aliskerov and Andre Muniz, wins over Ismail Naurdiev and Brad Tavares.",
+     "At full trust Tulio's numbers stretch both ways: the card's best output (+2.35) and power +0.80, but a chin of -0.89 and the card's worst wrestling defence (-1.02). He has lost his last two, a decision to Roman Kopylov (now in the main event) in May and a round-two knockout by Christian Leroy Duncan, after stopping Tresean Gore and Ihor Potieria. Park (output +0.61, wrestling defence -0.46) has gone to decision in each of his last four: losses to Ikram Aliskerov and Andre Muniz, wins over Ismail Naurdiev and Brad Tavares.",
      "Tulio by KO is 30.9% and Tulio by decision 30.2%, then Park by decision 16.2%, Park by KO 11.9% and Park by submission 9.0%. 46.4% go the distance, fourth-most on the card. O/U: Over 1.5 63.9%, Over 2.5 50.6%."
     ],
     "synopsis": {
@@ -3373,7 +3373,7 @@
     ],
     "matchupAnalysis": [
      "Santos 55.6% at featherweight, a close call that goes against Elo: Riley is 1769 on 3 fights, Santos 1675 on 4 (94 points). Both trusts are user overrides, Riley 0.50 (computed 0.34) and Santos 0.90 (computed 0.73). The hand-tuned layer leans to Santos (63.8%). The biggest pushes toward Santos are the model discounting Riley's perfect record (14-0, 3-0 in the UFC), then the hand-tuned view and Santos's opponent-adjusted takedown edge. Pushing back toward Riley: Elo, age (Riley 27.4, Santos 30.0), his opponent-adjusted striking, and Santos's 654-day layoff, the longest on the card.",
-     "Riley (output +0.88, power +0.60, KO threat 1.19) knocked out Kai Kamaka in round one in July after a decision over Michael Aswell and a round-two stoppage of Bogdan Grad. Santos has the card's best wrestling defence (+0.97) and grappling +0.90, with a chin of -0.63. He last fought in February 2025, submitting Jack Jenkins in round three after a decision over Yizha; his losses were to David Onama by knockout and Lerone Murphy by decision.",
+     "Riley (output +0.88, power +0.60, KO threat 1.19) knocked out Kai Kamaka in round one in July after a decision over Michael Aswell and a round-two stoppage of Bogdan Grad. Santos has wrestling defence +0.97 (second on the card to Kopylov) and grappling +0.90, with a chin of -0.63. He last fought in February 2025, submitting Jack Jenkins in round three after a decision over Yizha; his losses were to David Onama by knockout and Lerone Murphy by decision.",
      "Santos by decision is 28.6%, Riley by KO 21.6% and Riley by decision 21.6%, Santos by submission 15.8% and Santos by KO 11.1%. 50.2% go the distance, the most decision-heavy fight on the card. O/U: Over 1.5 67.5%, Over 2.5 54.6%."
     ],
     "synopsis": {
