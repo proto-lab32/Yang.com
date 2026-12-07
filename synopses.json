@@ -21,9 +21,9 @@
    "division": "Heavyweight",
    "dataMode": null,
    "f1Short": "Pavlovich",
-   "f1Pct": 60,
+   "f1Pct": 61,
    "f2Short": "Pereira",
-   "f2Pct": 40
+   "f2Pct": 39
   },
   {
    "f1": "Brandon Moreno",
@@ -43,9 +43,9 @@
    "division": "Bantamweight",
    "dataMode": null,
    "f1Short": "Phillips",
-   "f1Pct": 34,
+   "f1Pct": 32,
    "f2Short": "Ewing",
-   "f2Pct": 66
+   "f2Pct": 68
   },
   {
    "f1": "Junior Tafa",
@@ -65,9 +65,9 @@
    "division": "Lightweight",
    "dataMode": null,
    "f1Short": "Padilla",
-   "f1Pct": 55,
+   "f1Pct": 56,
    "f2Short": "Hooper",
-   "f2Pct": 45
+   "f2Pct": 44
   },
   {
    "f1": "Nilson Rojas",
@@ -87,9 +87,9 @@
    "division": "Women's Strawweight",
    "dataMode": null,
    "f1Short": "Hill",
-   "f1Pct": 14,
+   "f1Pct": 13,
    "f2Short": "Dyer",
-   "f2Pct": 86
+   "f2Pct": 87
   },
   {
    "f1": "Jacqueline Cavalcanti",
@@ -98,9 +98,9 @@
    "division": "Women's Bantamweight",
    "dataMode": null,
    "f1Short": "Cavalcanti",
-   "f1Pct": 55,
+   "f1Pct": 53,
    "f2Short": "Montague",
-   "f2Pct": 45
+   "f2Pct": 47
   },
   {
    "f1": "Chris Gutierrez",
@@ -109,9 +109,9 @@
    "division": "Bantamweight",
    "dataMode": null,
    "f1Short": "Gutierrez",
-   "f1Pct": 25,
+   "f1Pct": 23,
    "f2Short": "Haddon",
-   "f2Pct": 75
+   "f2Pct": 77
   },
   {
    "f1": "Damian Pinas",
@@ -120,9 +120,9 @@
    "division": "Light Heavyweight",
    "dataMode": null,
    "f1Short": "Pinas",
-   "f1Pct": 81,
+   "f1Pct": 83,
    "f2Short": "Ewert",
-   "f2Pct": 19
+   "f2Pct": 17
   },
   {
    "f1": "King Green",
@@ -142,9 +142,9 @@
    "division": "Featherweight",
    "dataMode": null,
    "f1Short": "Yannis",
-   "f1Pct": 63,
+   "f1Pct": 64,
    "f2Short": "Wellmaker",
-   "f2Pct": 37
+   "f2Pct": 36
   }
  ],
  "fights": [
@@ -416,38 +416,38 @@
    "f1": "Sergei Pavlovich",
    "f2": "Alex Pereira",
    "rounds": 5,
-   "division": "Heavyweight  •  all-fights",
+   "division": "Heavyweight  •  all-fights  •  Pavlovich trust 1.00 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Pavlovich",
      "f2Short": "Pereira",
      "modelProb": {
-      "f1": 59.7,
-      "f2": 40.3
+      "f1": 60.6,
+      "f2": 39.4
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 43.2,
-       "f2": 29.5
+       "f1": 44.2,
+       "f2": 29
       },
       {
        "name": "Submission",
-       "f1": 2.2,
-       "f2": 1.7
+       "f1": 2,
+       "f2": 1.6
       },
       {
        "name": "Decision",
-       "f1": 14.3,
-       "f2": 9.1
+       "f1": 14.4,
+       "f2": 8.8
       }
      ],
-     "decisionPct": 23.5,
+     "decisionPct": 23.2,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 30
+       "pct": 29.6
       },
       {
        "r": 2,
@@ -455,38 +455,38 @@
       },
       {
        "r": 3,
-       "pct": 12.6
+       "pct": 12.8
       },
       {
        "r": 4,
-       "pct": 7
+       "pct": 7.2
       },
       {
        "r": 5,
-       "pct": 5.2
+       "pct": 5.5
       }
      ]
     },
     "overUnder": [
      {
       "line": 1.5,
-      "under": 40.2,
-      "over": 59.8
+      "under": 39.8,
+      "over": 60.2
      },
      {
       "line": 2.5,
-      "under": 58.1,
-      "over": 41.9
+      "under": 57.8,
+      "over": 42.2
      },
      {
       "line": 3.5,
-      "under": 67.8,
-      "over": 32.2
+      "under": 67.7,
+      "over": 32.3
      },
      {
       "line": 4.5,
-      "under": 73.9,
-      "over": 26.1
+      "under": 74,
+      "over": 26
      }
     ],
     "composites": {
@@ -494,9 +494,9 @@
      "rows": [
       {
        "name": "Power",
-       "f1": 1.06,
+       "f1": 1.17,
        "f2": 0.51,
-       "delta": 0.55
+       "delta": 0.66
       },
       {
        "name": "Chin",
@@ -506,27 +506,27 @@
       },
       {
        "name": "Output",
-       "f1": 0.32,
+       "f1": 0.36,
        "f2": 0.64,
-       "delta": -0.31
+       "delta": -0.28
       },
       {
        "name": "Grappling",
-       "f1": -0.03,
+       "f1": -0.04,
        "f2": -0.75,
        "delta": 0.71
       },
       {
        "name": "Wrestling Def",
-       "f1": 0.95,
+       "f1": 1.05,
        "f2": 0.53,
-       "delta": 0.42
+       "delta": 0.52
       },
       {
        "name": "Cardio",
-       "f1": 1.85,
+       "f1": 2.03,
        "f2": 0.45,
-       "delta": 1.4
+       "delta": 1.58
       },
       {
        "name": "Reach",
@@ -539,12 +539,12 @@
     "styleProfiles": [
      {
       "name": "Pressure",
-      "f1": 0.65,
+      "f1": 0.67,
       "f2": 0.61
      },
      {
       "name": "Counter",
-      "f1": 0.63,
+      "f1": 0.64,
       "f2": 0.49
      },
      {
@@ -571,7 +571,7 @@
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
-      "f1": "0.906 (63.4 min)",
+      "f1": "1.000 (63.4 min)",
       "f2": "1.000 (139.2 min)"
      },
      {
@@ -603,37 +603,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "+0.578",
+      "value": "+0.697",
       "reads": "Toward Pavlovich"
      },
      {
       "name": "KO threat — Pavlovich",
-      "value": "+1.857",
+      "value": "+1.967",
       "reads": "Above-avg"
      },
      {
       "name": "KO threat — Pereira",
-      "value": "+0.560",
+      "value": "+0.554",
       "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Pavlovich",
-      "value": "-0.352",
+      "value": "-0.350",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Pereira",
-      "value": "-1.243",
+      "value": "-1.303",
       "reads": "Below-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "9.6%",
+      "value": "9.5%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "90.4%",
+      "value": "90.5%",
       "reads": ""
      },
      {
@@ -643,7 +643,7 @@
      },
      {
       "name": "GBM P(Pavlovich wins)",
-      "value": "59.7% calibrated  (HT 61.3%)",
+      "value": "60.6% calibrated  (HT 63.5%)",
       "reads": ""
      }
     ],
@@ -666,13 +666,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Pavlovich 59.7% over five rounds at heavyweight, close to the hand-tuned layer (61.3%). Elo is on the other side: Pereira 2254 over 13 rated fights to Pavlovich's 2116 over 12, 137 points, almost all of it earned at light heavyweight and middleweight. Age is the largest push toward Pavlovich (34.6 to Pereira's 39.4, the third-oldest on the card), followed by the pre-UFC record (12-0 to 3-1), Pavlovich's opponent-adjusted head-strike edge and the hand-tuned view. This is Pereira's second heavyweight fight; he was knocked out by Ciryl Gane in round two of the first, in June.",
-     "Pavlovich has the card's best power (+1.06), longest reach (+2.36) and highest KO threat (1.86), with cardio +1.85 and wrestling defence +0.95; his chin reads -0.43. He knocked out Tallison Teixeira in round one in May after decisions over Waldo Cortes Acosta and Jairzinho Rozenstruik, and his last loss was a decision to Alexander Volkov. Pereira's composites, pooled from all his fights and set against the heavyweight population, show output +0.64 and power +0.51, with chin -0.66 and grappling -0.75. Before the Gane loss he knocked out Magomed Ankalaev in round one, seven months after losing a five-round decision to him.",
-     "Pavlovich by KO is the likeliest ending by a distance at 43.2%, then Pereira by KO 29.5%, Pavlovich by decision 14.3% and Pereira by decision 9.1%; submissions 2.2% and 1.7%. Only 23.5% go the distance, the fewest on the card. Finish risk by round: 30.0%, 21.7%, 12.6%, 7.0%, 5.2%. O/U: Over 1.5 59.8%, Over 2.5 41.9%, Over 3.5 32.2%, Over 4.5 26.1%."
+     "Pavlovich 60.6% over five rounds at heavyweight, close to the hand-tuned layer (63.5%). His trust is a user override, 1.00 in place of the computed 0.91, which lifts his composites slightly. Elo is on the other side: Pereira 2254 over 13 rated fights to Pavlovich's 2116 over 12, 137 points, almost all of it earned at light heavyweight and middleweight. Age is the largest push toward Pavlovich (34.6 to Pereira's 39.4, the third-oldest on the card), followed by the pre-UFC record (12-0 to 3-1), Pavlovich's opponent-adjusted head-strike edge and the hand-tuned view. This is Pereira's second heavyweight fight; he was knocked out by Ciryl Gane in round two of the first, in June.",
+     "Pavlovich has the card's longest reach (+2.36) and highest KO threat (1.97), with power +1.17 (second on the card to Damian Pinas), cardio +2.03 and wrestling defence +1.05; his chin reads -0.43. He knocked out Tallison Teixeira in round one in May after decisions over Waldo Cortes Acosta and Jairzinho Rozenstruik, and his last loss was a decision to Alexander Volkov. Pereira's composites, pooled from all his fights and set against the heavyweight population, show output +0.64 and power +0.51, with chin -0.66 and grappling -0.75. Before the Gane loss he knocked out Magomed Ankalaev in round one, seven months after losing a five-round decision to him.",
+     "Pavlovich by KO is the likeliest ending by a distance at 44.2%, then Pereira by KO 29.0%, Pavlovich by decision 14.4% and Pereira by decision 8.8%; submissions 2.0% and 1.6%. Only 23.2% go the distance, the fewest on the card. Finish risk by round: 29.6%, 21.7%, 12.8%, 7.2%, 5.5%. O/U: Over 1.5 60.2%, Over 2.5 42.2%, Over 3.5 32.3%, Over 4.5 26.0%."
     ],
     "synopsis": {
      "lean": "Sergei Pavlovich",
-     "body": "59.7%. Elo favours Pereira by 137 points, but that rating was built at lighter weights; age, Pavlovich's power and reach, and Pereira's knockout loss in his only heavyweight fight put the model on Pavlovich. A Pavlovich knockout (43.2%) is the likeliest ending."
+     "body": "60.6% (trust 1.00 override). Elo favours Pereira by 137 points, but that rating was built at lighter weights; age, Pavlovich's power and reach, and Pereira's knockout loss in his only heavyweight fight put the model on Pavlovich. A Pavlovich knockout (44.2%) is the likeliest ending."
     }
    }
   },
@@ -926,34 +926,34 @@
    "f1": "Kyler Phillips",
    "f2": "Ethyn Ewing",
    "rounds": 3,
-   "division": "Bantamweight  •  all-fights",
+   "division": "Bantamweight  •  all-fights  •  Ewing trust 0.50 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Phillips",
      "f2Short": "Ewing",
      "modelProb": {
-      "f1": 33.8,
-      "f2": 66.2
+      "f1": 31.8,
+      "f2": 68.2
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 10.2,
-       "f2": 23
+       "f1": 9.7,
+       "f2": 23.7
       },
       {
        "name": "Submission",
-       "f1": 4.4,
-       "f2": 4.1
+       "f1": 4.1,
+       "f2": 4.4
       },
       {
        "name": "Decision",
-       "f1": 19.2,
-       "f2": 39
+       "f1": 18,
+       "f2": 40.1
       }
      ],
-     "decisionPct": 58.2,
+     "decisionPct": 58.1,
      "roundsFinish": [
       {
        "r": 1,
@@ -961,7 +961,7 @@
       },
       {
        "r": 2,
-       "pct": 14.5
+       "pct": 14.6
       },
       {
        "r": 3,
@@ -972,13 +972,13 @@
     "overUnder": [
      {
       "line": 1.5,
-      "under": 25.9,
-      "over": 74.1
+      "under": 26,
+      "over": 74
      },
      {
       "line": 2.5,
-      "under": 37.7,
-      "over": 62.3
+      "under": 37.8,
+      "over": 62.2
      }
     ],
     "composites": {
@@ -987,38 +987,38 @@
       {
        "name": "Power",
        "f1": -0.23,
-       "f2": 0.34,
-       "delta": -0.57
+       "f2": 0.44,
+       "delta": -0.67
       },
       {
        "name": "Chin",
        "f1": 0.61,
-       "f2": 0.26,
-       "delta": 0.35
+       "f2": 0.34,
+       "delta": 0.27
       },
       {
        "name": "Output",
        "f1": 0.46,
-       "f2": 0.81,
-       "delta": -0.35
+       "f2": 1.07,
+       "delta": -0.6
       },
       {
        "name": "Grappling",
        "f1": 0.62,
-       "f2": -0.06,
-       "delta": 0.68
+       "f2": -0.08,
+       "delta": 0.7
       },
       {
        "name": "Wrestling Def",
        "f1": 0.73,
-       "f2": 0.58,
-       "delta": 0.15
+       "f2": 0.76,
+       "delta": -0.03
       },
       {
        "name": "Cardio",
        "f1": -0.58,
-       "f2": 0.58,
-       "delta": -1.16
+       "f2": 0.68,
+       "delta": -1.26
       },
       {
        "name": "Reach",
@@ -1032,39 +1032,39 @@
      {
       "name": "Pressure",
       "f1": 0.52,
-      "f2": 0.63
+      "f2": 0.67
      },
      {
       "name": "Counter",
       "f1": 0.41,
-      "f2": 0.49
+      "f2": 0.48
      },
      {
       "name": "Wrestler",
       "f1": 0.61,
-      "f2": 0.5
+      "f2": 0.49
      },
      {
       "name": "Finisher",
       "f1": 0.5,
-      "f2": 0.51
+      "f2": 0.52
      },
      {
       "name": "Early-Finish Score",
       "f1": 0.3,
-      "f2": 0.36
+      "f2": 0.37
      },
      {
       "name": "Early Vulnerability",
       "f1": 0.06,
-      "f2": 0.28
+      "f2": 0.27
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
       "f1": "1.000 (138.3 min)",
-      "f2": "0.382 (26.7 min)"
+      "f2": "0.500 (26.7 min)"
      },
      {
       "name": "Decision trust",
@@ -1095,37 +1095,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "-0.217",
+      "value": "-0.546",
       "reads": "Toward Ewing"
      },
      {
       "name": "KO threat — Phillips",
-      "value": "-0.308",
+      "value": "-0.389",
       "reads": "Below-avg"
      },
      {
       "name": "KO threat — Ewing",
-      "value": "-0.570",
+      "value": "-0.465",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Phillips",
-      "value": "+0.208",
-      "reads": "Above-avg"
+      "value": "+0.085",
+      "reads": "Near avg"
      },
      {
       "name": "Sub threat — Ewing",
-      "value": "-0.543",
+      "value": "-0.553",
       "reads": "Below-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "18.6%",
+      "value": "15.9%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "81.4%",
+      "value": "84.1%",
       "reads": ""
      },
      {
@@ -1135,7 +1135,7 @@
      },
      {
       "name": "GBM P(Phillips wins)",
-      "value": "33.8% calibrated  (HT 42.5%)",
+      "value": "31.8% calibrated  (HT 31.1%)",
       "reads": ""
      }
     ],
@@ -1158,13 +1158,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Ewing 66.2% at bantamweight; the hand-tuned layer has him at 57.5%. Elo is the biggest driver: Ewing 1872 over just 2 fights to Phillips's 1703 over 11, 169 points. Next come age (Phillips 31.5, Ewing 28.8), Phillips's less stable recent record and Ewing's opponent-adjusted head-strike edge. The model discounts Ewing's perfect 2-0 UFC record, which is the main push back toward Phillips.",
-     "Phillips has lost three straight decisions, to Charles Jourdain in April, Vinicius Oliveira and Rob Font, after beating Pedro Munhoz. He has never been finished in the UFC, and his chin (+0.61), grappling (+0.62), wrestling defence (+0.73) and reach (+1.48) all read above average. Ewing has 27 UFC minutes (trust 0.38): a decision over Malcolm Wellmaker (also on this card) at featherweight, then a third-round knockout of Rafael Estevam in April. His composites show output +0.81 and power +0.34, and he out-lands opponents by 2.92 strikes a minute. He was 8-2 before the UFC, with six knockouts.",
-     "Ewing by decision is 39.0%, Ewing by KO 23.0%, Phillips by decision 19.2%, Phillips by KO 10.2%; submissions 4.4% (Phillips) and 4.1%. 58.2% go the distance. Finish risk by round: 19.2%, 14.5%, 8.1%. O/U: Over 1.5 74.1%, Over 2.5 62.3%."
+     "Ewing 68.2% at bantamweight, now in line with the hand-tuned layer (68.9%). Ewing's trust is a user override, 0.50 in place of the computed 0.38 from 27 UFC minutes. Elo is the biggest driver: Ewing 1872 over just 2 fights to Phillips's 1703 over 11, 169 points. Next come age (Phillips 31.5, Ewing 28.8), the hand-tuned view, Phillips's less stable recent record and Ewing's opponent-adjusted head-strike edge. The model discounts Ewing's perfect 2-0 UFC record, which is the main push back toward Phillips.",
+     "Phillips has lost three straight decisions, to Charles Jourdain in April, Vinicius Oliveira and Rob Font, after beating Pedro Munhoz. He has never been finished in the UFC, and his chin (+0.61), grappling (+0.62), wrestling defence (+0.73) and reach (+1.48) all read above average. Ewing beat Malcolm Wellmaker (also on this card) on points at featherweight, then knocked out Rafael Estevam in round three in April. At the override his composites show output +1.07, wrestling defence +0.76, cardio +0.68 and power +0.44, and he out-lands opponents by 2.92 strikes a minute. He was 8-2 before the UFC, with six knockouts.",
+     "Ewing by decision is 40.1%, Ewing by KO 23.7%, Phillips by decision 18.0%, Phillips by KO 9.7%; submissions 4.4% (Ewing) and 4.1%. 58.1% go the distance. Finish risk by round: 19.2%, 14.6%, 8.1%. O/U: Over 1.5 74.0%, Over 2.5 62.2%."
     ],
     "synopsis": {
      "lean": "Ethyn Ewing",
-     "body": "66.2%. Two UFC fights, but a 169-point Elo edge, youth and Phillips's three straight losses put the model on Ewing, even after it discounts his perfect record. An Ewing decision (39.0%) is the likeliest ending."
+     "body": "68.2% (trust 0.50 override). Two UFC fights, but a 169-point Elo edge, youth and Phillips's three straight losses put the model on Ewing, even after it discounts his perfect record. An Ewing decision (40.1%) is the likeliest ending."
     }
    }
   },
@@ -1418,34 +1418,34 @@
    "f1": "Chris Padilla",
    "f2": "Chase Hooper",
    "rounds": 3,
-   "division": "Lightweight  •  all-fights",
+   "division": "Lightweight  •  all-fights  •  Padilla trust 1.00 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Padilla",
      "f2Short": "Hooper",
      "modelProb": {
-      "f1": 55.1,
-      "f2": 44.9
+      "f1": 55.5,
+      "f2": 44.5
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 21.7,
-       "f2": 8.7
+       "f1": 21.9,
+       "f2": 8.9
       },
       {
        "name": "Submission",
-       "f1": 5.2,
-       "f2": 14.7
+       "f1": 5.3,
+       "f2": 14.4
       },
       {
        "name": "Decision",
-       "f1": 28.1,
-       "f2": 21.5
+       "f1": 28.3,
+       "f2": 21.1
       }
      ],
-     "decisionPct": 49.6,
+     "decisionPct": 49.5,
      "roundsFinish": [
       {
        "r": 1,
@@ -1464,13 +1464,13 @@
     "overUnder": [
      {
       "line": 1.5,
-      "under": 33.6,
-      "over": 66.4
+      "under": 33.7,
+      "over": 66.3
      },
      {
       "line": 2.5,
-      "under": 46.2,
-      "over": 53.8
+      "under": 46.3,
+      "over": 53.7
      }
     ],
     "composites": {
@@ -1484,33 +1484,33 @@
       },
       {
        "name": "Chin",
-       "f1": 0.62,
+       "f1": 0.64,
        "f2": -1.33,
-       "delta": 1.96
+       "delta": 1.97
       },
       {
        "name": "Output",
-       "f1": 1.25,
+       "f1": 1.28,
        "f2": 1.43,
-       "delta": -0.19
+       "delta": -0.15
       },
       {
        "name": "Grappling",
-       "f1": 0.26,
+       "f1": 0.27,
        "f2": 1.64,
        "delta": -1.38
       },
       {
        "name": "Wrestling Def",
-       "f1": 1.02,
+       "f1": 1.04,
        "f2": -0.19,
-       "delta": 1.2
+       "delta": 1.23
       },
       {
        "name": "Cardio",
-       "f1": 0.84,
+       "f1": 0.86,
        "f2": 1.93,
-       "delta": -1.08
+       "delta": -1.07
       },
       {
        "name": "Reach",
@@ -1528,7 +1528,7 @@
      },
      {
       "name": "Counter",
-      "f1": 0.39,
+      "f1": 0.38,
       "f2": 0.41
      },
      {
@@ -1548,14 +1548,14 @@
      },
      {
       "name": "Early Vulnerability",
-      "f1": 0.06,
+      "f1": 0.05,
       "f2": 0.66
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
-      "f1": "0.975 (68.3 min)",
+      "f1": "1.000 (68.3 min)",
       "f2": "1.000 (131.9 min)"
      },
      {
@@ -1587,37 +1587,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "-0.134",
+      "value": "-0.082",
       "reads": "Toward Hooper"
      },
      {
       "name": "KO threat — Padilla",
-      "value": "+1.304",
+      "value": "+1.306",
       "reads": "Above-avg"
      },
      {
       "name": "KO threat — Hooper",
-      "value": "-0.928",
+      "value": "-0.944",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Padilla",
-      "value": "+0.438",
+      "value": "+0.446",
       "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Hooper",
-      "value": "+1.142",
+      "value": "+1.120",
       "reads": "Above-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "27.4%",
+      "value": "27.0%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "72.6%",
+      "value": "73.0%",
       "reads": ""
      },
      {
@@ -1627,7 +1627,7 @@
      },
      {
       "name": "GBM P(Padilla wins)",
-      "value": "55.1% calibrated  (HT 51.0%)",
+      "value": "55.5% calibrated  (HT 52.8%)",
       "reads": ""
      }
     ],
@@ -1650,13 +1650,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Padilla 55.1% at lightweight, the closest fight on the card; the hand-tuned layer is level (51.0%). Elo is the largest single input and favours Padilla heavily, 1904 over 6 fights to Hooper's 1609 over 15, a 296-point gap. Padilla's opponent-adjusted striking edges add to it. Pulling it back: age (Padilla 31.2, Hooper 27.2), Hooper's better pre-UFC record (7-0-1 to 13-6) and the model's discount of Padilla's recent form.",
-     "Padilla submitted Nasrat Haqparast in round three in August after a decision loss to MarQuel Mederos; before that he knocked out Ismael Bonfim and outpointed Jai Herbert. He has never been finished in the UFC. His output (+1.25), wrestling defence (+1.02), chin (+0.62) and cardio (+0.84) are all above average, and his KO threat is 1.30. Hooper has the card's best grappling (+1.64) and highest submission threat (1.14), with cardio +1.93 and output +1.43, but his chin reads -1.33: he was knocked out in round one by Alexander Hernandez and by Lance Gibson Jr., around a decision over Jim Miller and a first-round submission of Mitch Ramirez in July.",
-     "Padilla by decision is 28.1%, Padilla by KO 21.7%, Hooper by decision 21.5%, Hooper by submission 14.7%, Hooper by KO 8.7% and Padilla by submission 5.2%. 49.6% go the distance. Finish risk by round: 26.2%, 16.3%, 8.0%. O/U: Over 1.5 66.4%, Over 2.5 53.8%."
+     "Padilla 55.5% at lightweight, the second-closest fight on the card; the hand-tuned layer is near level (52.8%). Padilla's trust is a user override, 1.00 in place of the computed 0.98, which barely changes his numbers. Elo is the largest single input and favours Padilla heavily, 1904 over 6 fights to Hooper's 1609 over 15, a 296-point gap. Padilla's opponent-adjusted striking edges add to it. Pulling it back: age (Padilla 31.2, Hooper 27.2), Hooper's better pre-UFC record (7-0-1 to 13-6) and the model's discount of Padilla's recent form.",
+     "Padilla submitted Nasrat Haqparast in round three in August after a decision loss to MarQuel Mederos; before that he knocked out Ismael Bonfim and outpointed Jai Herbert. He has never been finished in the UFC. His output (+1.28), wrestling defence (+1.04), chin (+0.64) and cardio (+0.86) are all above average, and his KO threat is 1.31. Hooper has the card's best grappling (+1.64) and highest submission threat (1.12), with cardio +1.93 and output +1.43, but his chin reads -1.33: he was knocked out in round one by Alexander Hernandez and by Lance Gibson Jr., around a decision over Jim Miller and a first-round submission of Mitch Ramirez in July.",
+     "Padilla by decision is 28.3%, Padilla by KO 21.9%, Hooper by decision 21.1%, Hooper by submission 14.4%, Hooper by KO 8.9% and Padilla by submission 5.3%. 49.5% go the distance. Finish risk by round: 26.2%, 16.3%, 8.0%. O/U: Over 1.5 66.3%, Over 2.5 53.7%."
     ],
     "synopsis": {
      "lean": "Chris Padilla",
-     "body": "55.1%, the closest fight on the card. Elo (296 points) and Padilla's striking against Hooper's chin, offset by age and Hooper's grappling (the card's best). Padilla by decision (28.1%) narrowly leads the method split; a Hooper submission is 14.7%."
+     "body": "55.5% (trust 1.00 override). Elo (296 points) and Padilla's striking against Hooper's chin, offset by age and Hooper's grappling (the card's best). Padilla by decision (28.3%) narrowly leads the method split; a Hooper submission is 14.4%."
     }
    }
   },
@@ -1910,59 +1910,59 @@
    "f1": "Angela Hill",
    "f2": "Shanelle Dyer",
    "rounds": 3,
-   "division": "Women's Strawweight  •  all-fights",
+   "division": "Women's Strawweight  •  all-fights  •  Dyer trust 0.60 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Hill",
      "f2Short": "Dyer",
      "modelProb": {
-      "f1": 13.7,
-      "f2": 86.3
+      "f1": 12.8,
+      "f2": 87.2
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 2.7,
-       "f2": 22.1
+       "f1": 2.8,
+       "f2": 23.6
       },
       {
        "name": "Submission",
-       "f1": 0.9,
-       "f2": 3.3
+       "f1": 0.8,
+       "f2": 3.1
       },
       {
        "name": "Decision",
-       "f1": 10,
-       "f2": 60.9
+       "f1": 9.2,
+       "f2": 60.5
       }
      ],
-     "decisionPct": 71,
+     "decisionPct": 69.7,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 8.1
+       "pct": 8.4
       },
       {
        "r": 2,
-       "pct": 14.1
+       "pct": 14.8
       },
       {
        "r": 3,
-       "pct": 6.8
+       "pct": 7.1
       }
      ]
     },
     "overUnder": [
      {
       "line": 1.5,
-      "under": 14.7,
-      "over": 85.3
+      "under": 15.3,
+      "over": 84.7
      },
      {
       "line": 2.5,
-      "under": 25.6,
-      "over": 74.4
+      "under": 26.8,
+      "over": 73.2
      }
     ],
     "composites": {
@@ -1971,38 +1971,38 @@
       {
        "name": "Power",
        "f1": -0.07,
-       "f2": 0.7,
-       "delta": -0.77
+       "f2": 0.86,
+       "delta": -0.93
       },
       {
        "name": "Chin",
        "f1": -0.17,
-       "f2": -1.05,
-       "delta": 0.87
+       "f2": -1.25,
+       "delta": 1.07
       },
       {
        "name": "Output",
        "f1": 0.33,
-       "f2": 1.03,
-       "delta": -0.71
+       "f2": 1.32,
+       "delta": -0.99
       },
       {
        "name": "Grappling",
        "f1": -0.31,
-       "f2": -0.04,
-       "delta": -0.26
+       "f2": -0.05,
+       "delta": -0.25
       },
       {
        "name": "Wrestling Def",
        "f1": 0.32,
-       "f2": 0.73,
-       "delta": -0.42
+       "f2": 0.94,
+       "delta": -0.62
       },
       {
        "name": "Cardio",
        "f1": -0.15,
-       "f2": 0.6,
-       "delta": -0.74
+       "f2": 0.71,
+       "delta": -0.85
       },
       {
        "name": "Reach",
@@ -2016,12 +2016,12 @@
      {
       "name": "Pressure",
       "f1": 0.53,
-      "f2": 0.66
+      "f2": 0.7
      },
      {
       "name": "Counter",
       "f1": 0.41,
-      "f2": 0.49
+      "f2": 0.48
      },
      {
       "name": "Wrestler",
@@ -2031,12 +2031,12 @@
      {
       "name": "Finisher",
       "f1": 0.44,
-      "f2": 0.79
+      "f2": 0.84
      },
      {
       "name": "Early-Finish Score",
       "f1": 0.2,
-      "f2": 0.66
+      "f2": 0.68
      },
      {
       "name": "Early Vulnerability",
@@ -2048,7 +2048,7 @@
      {
       "name": "Trust factor (minutes-based)",
       "f1": "1.000 (432.8 min)",
-      "f2": "0.471 (33.0 min)"
+      "f2": "0.600 (33.0 min)"
      },
      {
       "name": "Decision trust",
@@ -2079,37 +2079,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "-1.030",
+      "value": "-1.408",
       "reads": "Toward Dyer"
      },
      {
       "name": "KO threat — Hill",
-      "value": "+0.888",
+      "value": "+1.087",
       "reads": "Above-avg"
      },
      {
       "name": "KO threat — Dyer",
-      "value": "+0.921",
+      "value": "+1.079",
       "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Hill",
-      "value": "-0.743",
+      "value": "-0.871",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Dyer",
-      "value": "-0.246",
+      "value": "-0.251",
       "reads": "Below-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "12.6%",
+      "value": "12.4%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "87.4%",
+      "value": "87.6%",
       "reads": ""
      },
      {
@@ -2119,7 +2119,7 @@
      },
      {
       "name": "GBM P(Hill wins)",
-      "value": "13.7% calibrated  (HT 17.8%)",
+      "value": "12.8% calibrated  (HT 14.6%)",
       "reads": ""
      }
     ],
@@ -2142,13 +2142,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Dyer 86.3% at strawweight, the biggest favourite on the card; the hand-tuned layer has her at 82.2%. Elo is level (Dyer 1645 over 3 fights, Hill 1640 over 29). Almost all of the gap is age: Hill is 41.9, the oldest fighter on the card, and Dyer 25.6, which is by far the largest single input in any fight this week. The hand-tuned view, Hill's up-and-down record and Dyer's opponent-adjusted striking edges add to it; the model's discount of Dyer's two-fight win streak is the only notable push back.",
-     "Hill is 19-16, and her last four fights were all decisions: wins over Xiong Jingnan in May and Ketlen Souza, losses to Fatima Kline and Iasmin Lucindo. She has rarely been finished, but her composites are close to average (output +0.33, wrestling defence +0.32). Dyer has stopped her last two opponents, Ravena Oliveira in round two and Elise Reed in round three in August, after a Contender Series decision loss to Carol Foro. She brings output +1.03, power +0.70 and wrestling defence +0.73, and out-lands opponents by 3.27 strikes a minute; her chin reads -1.05 on 33 recorded minutes.",
-     "Dyer by decision is 60.9%, Dyer by KO 22.1%, Hill by decision 10.0%, Dyer by submission 3.3%, Hill by KO 2.7% and Hill by submission 0.9%. 71.0% go the distance, the most on the card. Finish risk by round: 8.1%, 14.1%, 6.8%. O/U: Over 1.5 85.3%, Over 2.5 74.4%."
+     "Dyer 87.2% at strawweight, the biggest favourite on the card; the hand-tuned layer has her at 85.4%. Dyer's trust is a user override, 0.60 in place of the computed 0.47 from 33 recorded minutes. Elo is level (Dyer 1645 over 3 fights, Hill 1640 over 29). Almost all of the gap is age: Hill is 41.9, the oldest fighter on the card, and Dyer 25.6, which is by far the largest single input in any fight this week. The hand-tuned view, Hill's up-and-down record and Dyer's opponent-adjusted striking edges add to it; the model's discount of Dyer's two-fight win streak is the only notable push back.",
+     "Hill is 19-16, and her last four fights were all decisions: wins over Xiong Jingnan in May and Ketlen Souza, losses to Fatima Kline and Iasmin Lucindo. She has rarely been finished, but her composites are close to average (output +0.33, wrestling defence +0.32). Dyer has stopped her last two opponents, Ravena Oliveira in round two and Elise Reed in round three in August, after a Contender Series decision loss to Carol Foro. At the override she shows output +1.32, wrestling defence +0.94, power +0.86 and cardio +0.71, and out-lands opponents by 3.27 strikes a minute; the override also sharpens her chin reading, to -1.25.",
+     "Dyer by decision is 60.5%, Dyer by KO 23.6%, Hill by decision 9.2%, Dyer by submission 3.1%, Hill by KO 2.8% and Hill by submission 0.8%. 69.7% go the distance, the most on the card. Finish risk by round: 8.4%, 14.8%, 7.1%. O/U: Over 1.5 84.7%, Over 2.5 73.2%."
     ],
     "synopsis": {
      "lean": "Shanelle Dyer",
-     "body": "86.3%, the biggest favourite on the card, almost entirely on a 16-year age gap; Elo has them level. The most decision-heavy fight on the card (71.0%), and a Dyer decision (60.9%) is the likeliest ending."
+     "body": "87.2% (trust 0.60 override), the biggest favourite on the card, almost entirely on a 16-year age gap; Elo has them level. The most decision-heavy fight on the card (69.7%), and a Dyer decision (60.5%) is the likeliest ending."
     }
    }
   },
@@ -2156,59 +2156,59 @@
    "f1": "Jacqueline Cavalcanti",
    "f2": "Michelle Montague",
    "rounds": 3,
-   "division": "Women's Bantamweight  •  all-fights",
+   "division": "Women's Bantamweight  •  all-fights  •  Montague trust 0.60 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Cavalcanti",
      "f2Short": "Montague",
      "modelProb": {
-      "f1": 55.4,
-      "f2": 44.6
+      "f1": 53.5,
+      "f2": 46.5
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 11.6,
-       "f2": 9.9
-      },
-      {
-       "name": "Submission",
-       "f1": 3.6,
+       "f1": 11.2,
        "f2": 9.6
       },
       {
+       "name": "Submission",
+       "f1": 3.5,
+       "f2": 9.8
+      },
+      {
        "name": "Decision",
-       "f1": 40.1,
-       "f2": 25.1
+       "f1": 38.7,
+       "f2": 27.2
       }
      ],
-     "decisionPct": 65.2,
+     "decisionPct": 65.9,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 11.2
+       "pct": 10.9
       },
       {
        "r": 2,
-       "pct": 11.3
+       "pct": 11.1
       },
       {
        "r": 3,
-       "pct": 12.3
+       "pct": 12.2
       }
      ]
     },
     "overUnder": [
      {
       "line": 1.5,
-      "under": 16.4,
-      "over": 83.6
+      "under": 16,
+      "over": 84
      },
      {
       "line": 2.5,
-      "under": 28.3,
-      "over": 71.7
+      "under": 27.7,
+      "over": 72.3
      }
     ],
     "composites": {
@@ -2217,38 +2217,38 @@
       {
        "name": "Power",
        "f1": -0.83,
-       "f2": -0.15,
-       "delta": -0.68
+       "f2": -0.2,
+       "delta": -0.62
       },
       {
        "name": "Chin",
        "f1": 0.74,
-       "f2": 0.24,
-       "delta": 0.5
+       "f2": 0.35,
+       "delta": 0.38
       },
       {
        "name": "Output",
        "f1": 1.94,
-       "f2": 0.11,
-       "delta": 1.83
+       "f2": 0.15,
+       "delta": 1.79
       },
       {
        "name": "Grappling",
        "f1": -0.81,
-       "f2": 1.03,
-       "delta": -1.84
+       "f2": 1.44,
+       "delta": -2.25
       },
       {
        "name": "Wrestling Def",
        "f1": 1.38,
-       "f2": -0.06,
-       "delta": 1.44
+       "f2": -0.08,
+       "delta": 1.47
       },
       {
        "name": "Cardio",
        "f1": -0.07,
-       "f2": 0.35,
-       "delta": -0.42
+       "f2": 0.4,
+       "delta": -0.47
       },
       {
        "name": "Reach",
@@ -2272,29 +2272,29 @@
      {
       "name": "Wrestler",
       "f1": 0.38,
-      "f2": 0.66
+      "f2": 0.72
      },
      {
       "name": "Finisher",
       "f1": 0.26,
-      "f2": 0.4
+      "f2": 0.36
      },
      {
       "name": "Early-Finish Score",
       "f1": 0.03,
-      "f2": 0.13
+      "f2": 0.12
      },
      {
       "name": "Early Vulnerability",
       "f1": 0.04,
-      "f2": 0.28
+      "f2": 0.26
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
       "f1": "1.000 (90.0 min)",
-      "f2": "0.429 (30.0 min)"
+      "f2": "0.600 (30.0 min)"
      },
      {
       "name": "Decision trust",
@@ -2325,37 +2325,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "+1.873",
+      "value": "+1.419",
       "reads": "Toward Cavalcanti"
      },
      {
       "name": "KO threat — Cavalcanti",
-      "value": "-0.955",
+      "value": "-1.074",
       "reads": "Below-avg"
      },
      {
       "name": "KO threat — Montague",
-      "value": "-1.111",
+      "value": "-1.169",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Cavalcanti",
-      "value": "-0.657",
+      "value": "-0.643",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Montague",
-      "value": "+0.056",
-      "reads": "Near avg"
+      "value": "+0.433",
+      "reads": "Above-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "12.7%",
+      "value": "18.8%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "87.3%",
+      "value": "81.2%",
       "reads": ""
      },
      {
@@ -2365,7 +2365,7 @@
      },
      {
       "name": "GBM P(Cavalcanti wins)",
-      "value": "55.4% calibrated  (HT 87.3%)",
+      "value": "53.5% calibrated  (HT 86.4%)",
       "reads": ""
      }
     ],
@@ -2388,13 +2388,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Cavalcanti 55.4% at bantamweight, far below the hand-tuned layer's 87.3%. Elo has them level (1749 over 5 fights to 1745 over 2). The hand-tuned view is the largest push toward Cavalcanti and age the next (Cavalcanti 29.3, Montague 33.0). Most of what the model takes back goes to Montague: her unbeaten pre-UFC record (6-0, every win a submission), her opponent-adjusted takedown and control edges, and the model's discount of Cavalcanti's recent and career record.",
-     "The two share an opponent: Cavalcanti outpointed Mayra Bueno Silva in November 2025, and Montague outpointed her in April. Every one of Cavalcanti's last four fights went the distance, including a decision loss to Ketlen Vieira in May. She has the card's best wrestling defence (+1.38) and output +1.94, with chin +0.74 and reach +1.27, but her power (-0.83) and grappling (-0.81) are below average and she has no UFC finishes. Montague is 8-0, 2-0 in the UFC with both wins on points (trust 0.43); her grappling reads +1.03.",
-     "Cavalcanti by decision is 40.1%, Montague by decision 25.1%, Cavalcanti by KO 11.6%, Montague by KO 9.9%, Montague by submission 9.6% and Cavalcanti by submission 3.6%. 65.2% go the distance, second-most on the card. Finish risk by round: 11.2%, 11.3%, 12.3%, the only fight on the card where it rises each round. O/U: Over 1.5 83.6%, Over 2.5 71.7%."
+     "Cavalcanti 53.5% at bantamweight, the closest fight on the card and far below the hand-tuned layer's 86.4%. Montague's trust is a user override, 0.60 in place of the computed 0.43 from 30 UFC minutes. Elo has them level (1749 over 5 fights to 1745 over 2). The hand-tuned view is the largest push toward Cavalcanti and age the next (Cavalcanti 29.3, Montague 33.0). Most of what the model takes back goes to Montague: her unbeaten pre-UFC record (6-0, every win a submission), her opponent-adjusted takedown and control edges, and the model's discount of Cavalcanti's recent and career record.",
+     "The two share an opponent: Cavalcanti outpointed Mayra Bueno Silva in November 2025, and Montague outpointed her in April. Every one of Cavalcanti's last four fights went the distance, including a decision loss to Ketlen Vieira in May. She has the card's best wrestling defence (+1.38) and output +1.94, with chin +0.74 and reach +1.27, but her power (-0.83) and grappling (-0.81) are below average and she has no UFC finishes. Montague is 8-0, 2-0 in the UFC with both wins on points; at the override her grappling reads +1.44, second on the card to Chase Hooper, and her submission threat rises to 0.43.",
+     "Cavalcanti by decision is 38.7%, Montague by decision 27.2%, Cavalcanti by KO 11.2%, Montague by submission 9.8%, Montague by KO 9.6% and Cavalcanti by submission 3.5%. 65.9% go the distance, second-most on the card. Finish risk by round: 10.9%, 11.1%, 12.2%, the only fight on the card where it rises each round. O/U: Over 1.5 84.0%, Over 2.5 72.3%."
     ],
     "synopsis": {
      "lean": "Jacqueline Cavalcanti",
-     "body": "55.4%, much closer than the hand-tuned layer (87.3%): the model credits Montague's unbeaten record and her takedown and control edges. A Cavalcanti decision (40.1%) is the likeliest ending; a Montague submission is 9.6%."
+     "body": "53.5% (Montague trust 0.60 override), the closest fight on the card and much closer than the hand-tuned layer (86.4%): the model credits Montague's unbeaten record and her takedown and control edges. A Cavalcanti decision (38.7%) is the likeliest ending; a Montague submission is 9.8%."
     }
    }
   },
@@ -2402,42 +2402,42 @@
    "f1": "Chris Gutierrez",
    "f2": "Cody Haddon",
    "rounds": 3,
-   "division": "Bantamweight  •  all-fights",
+   "division": "Bantamweight  •  all-fights  •  Haddon trust 0.50 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Gutierrez",
      "f2Short": "Haddon",
      "modelProb": {
-      "f1": 24.9,
-      "f2": 75.1
+      "f1": 22.9,
+      "f2": 77.1
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 8.2,
-       "f2": 22.9
+       "f1": 7.6,
+       "f2": 24.5
       },
       {
        "name": "Submission",
-       "f1": 1,
-       "f2": 10.6
+       "f1": 0.9,
+       "f2": 10.2
       },
       {
        "name": "Decision",
-       "f1": 15.7,
-       "f2": 41.6
+       "f1": 14.3,
+       "f2": 42.5
       }
      ],
-     "decisionPct": 57.3,
+     "decisionPct": 56.8,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 20
+       "pct": 20.3
       },
       {
        "r": 2,
-       "pct": 14.9
+       "pct": 15.1
       },
       {
        "r": 3,
@@ -2448,13 +2448,13 @@
     "overUnder": [
      {
       "line": 1.5,
-      "under": 26.9,
-      "over": 73.1
+      "under": 27.3,
+      "over": 72.7
      },
      {
       "line": 2.5,
-      "under": 38.7,
-      "over": 61.3
+      "under": 39.2,
+      "over": 60.8
      }
     ],
     "composites": {
@@ -2463,26 +2463,26 @@
       {
        "name": "Power",
        "f1": 0.28,
-       "f2": 0.55,
-       "delta": -0.26
+       "f2": 0.75,
+       "delta": -0.47
       },
       {
        "name": "Chin",
        "f1": 0.72,
-       "f2": 0.31,
-       "delta": 0.41
+       "f2": 0.43,
+       "delta": 0.29
       },
       {
        "name": "Output",
        "f1": 1.27,
-       "f2": 1.61,
-       "delta": -0.34
+       "f2": 2.23,
+       "delta": -0.96
       },
       {
        "name": "Grappling",
        "f1": -1.14,
-       "f2": 0.69,
-       "delta": -1.83
+       "f2": 0.95,
+       "delta": -2.1
       },
       {
        "name": "Wrestling Def",
@@ -2508,39 +2508,39 @@
      {
       "name": "Pressure",
       "f1": 0.67,
-      "f2": 0.7
+      "f2": 0.76
      },
      {
       "name": "Counter",
       "f1": 0.49,
-      "f2": 0.47
+      "f2": 0.45
      },
      {
       "name": "Wrestler",
       "f1": 0.32,
-      "f2": 0.59
+      "f2": 0.63
      },
      {
       "name": "Finisher",
       "f1": 0.41,
-      "f2": 0.55
+      "f2": 0.56
      },
      {
       "name": "Early-Finish Score",
       "f1": 0.34,
-      "f2": 0.52
+      "f2": 0.55
      },
      {
       "name": "Early Vulnerability",
       "f1": 0.04,
-      "f2": 0.27
+      "f2": 0.25
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
       "f1": "1.000 (203.2 min)",
-      "f2": "0.362 (25.3 min)"
+      "f2": "0.500 (25.3 min)"
      },
      {
       "name": "Decision trust",
@@ -2571,18 +2571,18 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "-1.072",
+      "value": "-1.769",
       "reads": "Toward Haddon"
      },
      {
       "name": "KO threat — Gutierrez",
-      "value": "-0.146",
-      "reads": "Near avg"
+      "value": "-0.265",
+      "reads": "Below-avg"
      },
      {
       "name": "KO threat — Haddon",
-      "value": "+0.026",
-      "reads": "Near avg"
+      "value": "+0.234",
+      "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Gutierrez",
@@ -2591,17 +2591,17 @@
      },
      {
       "name": "Sub threat — Haddon",
-      "value": "+0.610",
+      "value": "+0.891",
       "reads": "Above-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "26.3%",
-      "reads": "Mostly standing"
+      "value": "30.2%",
+      "reads": "Ground-heavy"
      },
      {
       "name": "Standing % of fight",
-      "value": "73.7%",
+      "value": "69.8%",
       "reads": ""
      },
      {
@@ -2611,7 +2611,7 @@
      },
      {
       "name": "GBM P(Gutierrez wins)",
-      "value": "24.9% calibrated  (HT 18.1%)",
+      "value": "22.9% calibrated  (HT 12.7%)",
       "reads": ""
      }
     ],
@@ -2634,13 +2634,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Haddon 75.1% at bantamweight; the hand-tuned layer has him at 81.9%. Age is the largest driver (Gutierrez 35.6, Haddon 28.2), then the hand-tuned view, the pre-UFC record (Haddon 6-1, Gutierrez 12-3-1), Gutierrez's volatility, Haddon's opponent-adjusted head-strike edge and Gutierrez's 429-day layoff. Elo leans the other way, Gutierrez 1786 over 14 fights to Haddon's 1735 over 3, 51 points, and the model discounts Haddon's perfect 3-0 record.",
-     "Gutierrez has not fought since a decision loss to Farid Basharat in October 2025; before that he outpointed John Castaneda at featherweight and Quang Le. His output (+1.27) and chin (+0.72) are good, and he absorbs only 1.31 head strikes a minute, but his grappling (-1.14) and reach (-1.00) are well below average. Haddon has 25 recorded minutes (trust 0.36): a first-round submission of Billy Brand on the Contender Series, a decision over Dan Argueta and a second-round knockout of Aoriqileng in May. His output reads +1.61, grappling +0.69 and power +0.55, and he has out-landed opponents by 6.12 strikes a minute.",
-     "Haddon by decision is 41.6%, Haddon by KO 22.9%, Gutierrez by decision 15.7%, Haddon by submission 10.6%, Gutierrez by KO 8.2% and Gutierrez by submission 1.0%. 57.3% go the distance. Finish risk by round: 20.0%, 14.9%, 7.8%. O/U: Over 1.5 73.1%, Over 2.5 61.3%."
+     "Haddon 77.1% at bantamweight, the third-biggest favourite on the card; the hand-tuned layer has him at 87.3%. Haddon's trust is a user override, 0.50 in place of the computed 0.36 from 25 recorded minutes. Age is the largest driver (Gutierrez 35.6, Haddon 28.2), with the hand-tuned view close behind, then the pre-UFC record (Haddon 6-1, Gutierrez 12-3-1), Gutierrez's volatility, Haddon's opponent-adjusted head-strike edge and Gutierrez's 429-day layoff. Elo leans the other way, Gutierrez 1786 over 14 fights to Haddon's 1735 over 3, 51 points, and the model discounts Haddon's perfect 3-0 record.",
+     "Gutierrez has not fought since a decision loss to Farid Basharat in October 2025; before that he outpointed John Castaneda at featherweight and Quang Le. His output (+1.27) and chin (+0.72) are good, and he absorbs only 1.31 head strikes a minute, but his grappling (-1.14) and reach (-1.00) are well below average. Haddon submitted Billy Brand in round one on the Contender Series, outpointed Dan Argueta and knocked out Aoriqileng in round two in May. At the override his output reads +2.23, second on the card to King Green, with grappling +0.95, power +0.75 and chin +0.43; he has out-landed opponents by 6.12 strikes a minute.",
+     "Haddon by decision is 42.5%, Haddon by KO 24.5%, Gutierrez by decision 14.3%, Haddon by submission 10.2%, Gutierrez by KO 7.6% and Gutierrez by submission 0.9%. 56.8% go the distance. Finish risk by round: 20.3%, 15.1%, 7.8%. O/U: Over 1.5 72.7%, Over 2.5 60.8%."
     ],
     "synopsis": {
      "lean": "Cody Haddon",
-     "body": "75.1%. Age, the hand-tuned view and Gutierrez's 14-month layoff outweigh a small Elo edge for Gutierrez and the model's discount of Haddon's 3-0 start. A Haddon decision (41.6%) is the likeliest ending."
+     "body": "77.1% (trust 0.50 override). Age, the hand-tuned view and Gutierrez's 14-month layoff outweigh a small Elo edge for Gutierrez and the model's discount of Haddon's 3-0 start. A Haddon decision (42.5%) is the likeliest ending."
     }
    }
   },
@@ -2648,38 +2648,38 @@
    "f1": "Damian Pinas",
    "f2": "Chris Ewert",
    "rounds": 3,
-   "division": "Light Heavyweight  •  all-fights",
+   "division": "Light Heavyweight  •  all-fights  •  Pinas trust 0.50, Ewert trust 0.35 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Pinas",
      "f2Short": "Ewert",
      "modelProb": {
-      "f1": 80.9,
-      "f2": 19.1
+      "f1": 83.1,
+      "f2": 16.9
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 56.3,
-       "f2": 10.8
+       "f1": 57.9,
+       "f2": 9.4
       },
       {
        "name": "Submission",
-       "f1": 6.5,
+       "f1": 6.4,
        "f2": 1.5
       },
       {
        "name": "Decision",
-       "f1": 18.1,
-       "f2": 6.8
+       "f1": 18.9,
+       "f2": 6
       }
      ],
-     "decisionPct": 24.8,
+     "decisionPct": 24.9,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 45.2
+       "pct": 45.5
       },
       {
        "r": 2,
@@ -2687,20 +2687,20 @@
       },
       {
        "r": 3,
-       "pct": 8.8
+       "pct": 8.4
       }
      ]
     },
     "overUnder": [
      {
       "line": 1.5,
-      "under": 55.1,
-      "over": 44.9
+      "under": 55.4,
+      "over": 44.6
      },
      {
       "line": 2.5,
-      "under": 70.7,
-      "over": 29.3
+      "under": 70.9,
+      "over": 29.1
      }
     ],
     "composites": {
@@ -2708,33 +2708,33 @@
      "rows": [
       {
        "name": "Power",
-       "f1": 0.67,
-       "f2": -0.2,
-       "delta": 0.87
+       "f1": 1.86,
+       "f2": -0.32,
+       "delta": 2.19
       },
       {
        "name": "Chin",
-       "f1": 0.15,
-       "f2": 0.08,
-       "delta": 0.08
+       "f1": 0.53,
+       "f2": 0.17,
+       "delta": 0.36
       },
       {
        "name": "Output",
-       "f1": 0.05,
-       "f2": -0.11,
-       "delta": 0.15
+       "f1": 0.16,
+       "f2": -0.17,
+       "delta": 0.34
       },
       {
        "name": "Grappling",
-       "f1": -0.01,
-       "f2": -0.11,
-       "delta": 0.11
+       "f1": -0.03,
+       "f2": -0.19,
+       "delta": 0.16
       },
       {
        "name": "Wrestling Def",
-       "f1": 0.08,
-       "f2": -0.23,
-       "delta": 0.31
+       "f1": 0.27,
+       "f2": -0.38,
+       "delta": 0.65
       },
       {
        "name": "Cardio",
@@ -2753,40 +2753,40 @@
     "styleProfiles": [
      {
       "name": "Pressure",
-      "f1": 0.52,
-      "f2": 0.5
+      "f1": 0.53,
+      "f2": 0.49
      },
      {
       "name": "Counter",
-      "f1": 0.58,
-      "f2": 0.46
+      "f1": 0.7,
+      "f2": 0.43
      },
      {
       "name": "Wrestler",
       "f1": 0.5,
-      "f2": 0.49
+      "f2": 0.48
      },
      {
       "name": "Finisher",
-      "f1": 0.53,
-      "f2": 0.43
+      "f1": 0.59,
+      "f2": 0.39
      },
      {
       "name": "Early-Finish Score",
-      "f1": 0.86,
-      "f2": 0.29
+      "f1": 0.91,
+      "f2": 0.27
      },
      {
       "name": "Early Vulnerability",
-      "f1": 0.29,
-      "f2": 0.14
+      "f1": 0.24,
+      "f2": 0.12
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
-      "f1": "0.146 (10.2 min)",
-      "f2": "0.214 (15.0 min)"
+      "f1": "0.500 (10.2 min)",
+      "f2": "0.350 (15.0 min)"
      },
      {
       "name": "Decision trust",
@@ -2817,37 +2817,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "+0.705",
+      "value": "+1.112",
       "reads": "Toward Pinas"
      },
      {
       "name": "KO threat — Pinas",
-      "value": "+0.795",
+      "value": "+1.897",
       "reads": "Above-avg"
      },
      {
       "name": "KO threat — Ewert",
-      "value": "-0.649",
+      "value": "-1.147",
       "reads": "Below-avg"
      },
      {
       "name": "Sub threat — Pinas",
-      "value": "+0.150",
-      "reads": "Near avg"
+      "value": "+0.221",
+      "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Ewert",
-      "value": "-0.165",
-      "reads": "Near avg"
+      "value": "-0.362",
+      "reads": "Below-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "21.3%",
+      "value": "23.2%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "78.7%",
+      "value": "76.8%",
       "reads": ""
      },
      {
@@ -2857,7 +2857,7 @@
      },
      {
       "name": "GBM P(Pinas wins)",
-      "value": "80.9% calibrated  (HT 81.7%)",
+      "value": "83.1% calibrated  (HT 90.4%)",
       "reads": ""
      }
     ],
@@ -2880,13 +2880,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Pinas 80.9% at light heavyweight, the second-biggest favourite on the card, in line with the hand-tuned layer (81.7%). Both men move up from middleweight for this fight. Elo is the largest driver, 1813 over 4 fights to Ewert's 1451 over 1, a 362-point gap, the widest on the card. Age is next (Pinas 24.7, the youngest on the card; Ewert 33.3), then the hand-tuned view and Ewert's 482-day layoff, the longest on the card. The model discounts Pinas's perfect record, the only real push toward Ewert.",
-     "Pinas has four recorded fights, all first-round stoppages (Vitor Costa on the Contender Series, then Wes Schultz, Cesar Almeida and Andrey Pulyaev in October), about 10 minutes in all, so his trust is only 0.15 and his composites stay near average apart from power (+0.67) and reach (+1.35). Ewert makes his UFC debut: his only recorded fight is a Contender Series decision loss to Yuri Panferov in August 2025 (15 minutes, trust 0.21); he is 9-2 overall, 8-1 before the UFC with six knockouts.",
-     "Pinas by KO is 56.3%, the highest single method on the card, then Pinas by decision 18.1%, Ewert by KO 10.8%, Ewert by decision 6.8%, Pinas by submission 6.5% and Ewert by submission 1.5%. Only 24.8% go the distance, and round one carries 45.2%. Finish risk by round: 45.2%, 21.2%, 8.8%. O/U: Over 1.5 44.9%, Over 2.5 29.3%."
+     "Pinas 83.1% at light heavyweight, the second-biggest favourite on the card; the hand-tuned layer has him at 90.4%. Both trusts are user overrides: Pinas 0.50 (computed 0.15 from about 10 minutes) and Ewert 0.35 (computed 0.21). Both men move up from middleweight for this fight. Elo is the largest driver, 1813 over 4 fights to Ewert's 1451 over 1, a 362-point gap, the widest on the card. Age is next (Pinas 24.7, the youngest on the card; Ewert 33.3), then the hand-tuned view and Ewert's 482-day layoff, the longest on the card. The model discounts Pinas's perfect record, the only real push toward Ewert.",
+     "Pinas has four recorded fights, all first-round stoppages (Vitor Costa on the Contender Series, then Wes Schultz, Cesar Almeida and Andrey Pulyaev in October). At the override his power reads +1.86, the best on the card, with reach +1.35 and chin +0.53, and his KO threat is 1.90, second only to Sergei Pavlovich. Ewert makes his UFC debut: his only recorded fight is a Contender Series decision loss to Yuri Panferov in August 2025 (15 minutes). He is 9-2 overall, 8-1 before the UFC with six knockouts; at his override his composites sit a little below average (power -0.32, wrestling defence -0.38).",
+     "Pinas by KO is 57.9%, the highest single method on the card, then Pinas by decision 18.9%, Ewert by KO 9.4%, Pinas by submission 6.4%, Ewert by decision 6.0% and Ewert by submission 1.5%. Only 24.9% go the distance, and round one carries 45.5%. Finish risk by round: 45.5%, 21.2%, 8.4%. O/U: Over 1.5 44.6%, Over 2.5 29.1%."
     ],
     "synopsis": {
      "lean": "Damian Pinas",
-     "body": "80.9%. The widest Elo gap on the card (362), youth and a 16-month layoff for Ewert, with both men debuting at light heavyweight. A Pinas knockout (56.3%) is the likeliest single method on the card."
+     "body": "83.1% (trust overrides 0.50 / 0.35). The widest Elo gap on the card (362), youth, the card's best power and a 16-month layoff for Ewert, with both men debuting at light heavyweight. A Pinas knockout (57.9%) is the likeliest single method on the card."
     }
    }
   },
@@ -3140,38 +3140,38 @@
    "f1": "John Yannis",
    "f2": "Malcolm Wellmaker",
    "rounds": 3,
-   "division": "Featherweight  •  all-fights",
+   "division": "Featherweight  •  all-fights  •  Yannis trust 0.50, Wellmaker trust 0.75 (override)",
    "dataMode": null,
    "sections": {
     "modelProjections": {
      "f1Short": "Yannis",
      "f2Short": "Wellmaker",
      "modelProb": {
-      "f1": 62.9,
-      "f2": 37.1
+      "f1": 63.8,
+      "f2": 36.2
      },
      "method": [
       {
        "name": "KO/TKO",
-       "f1": 31.1,
-       "f2": 14
+       "f1": 31.6,
+       "f2": 13.7
       },
       {
        "name": "Submission",
-       "f1": 4.2,
-       "f2": 4.1
+       "f1": 4.4,
+       "f2": 3.8
       },
       {
        "name": "Decision",
-       "f1": 27.5,
-       "f2": 19.1
+       "f1": 27.7,
+       "f2": 18.8
       }
      ],
-     "decisionPct": 46.6,
+     "decisionPct": 46.5,
      "roundsFinish": [
       {
        "r": 1,
-       "pct": 32.4
+       "pct": 32.5
       },
       {
        "r": 2,
@@ -3186,13 +3186,13 @@
     "overUnder": [
      {
       "line": 1.5,
-      "under": 39.3,
-      "over": 60.7
+      "under": 39.4,
+      "over": 60.6
      },
      {
       "line": 2.5,
-      "under": 50.3,
-      "over": 49.7
+      "under": 50.4,
+      "over": 49.6
      }
     ],
     "composites": {
@@ -3200,33 +3200,33 @@
      "rows": [
       {
        "name": "Power",
-       "f1": 0.25,
-       "f2": 0.7,
-       "delta": -0.45
+       "f1": 0.4,
+       "f2": 0.95,
+       "delta": -0.54
       },
       {
        "name": "Chin",
-       "f1": 0.13,
-       "f2": -0.37,
-       "delta": 0.5
+       "f1": 0.24,
+       "f2": -0.38,
+       "delta": 0.62
       },
       {
        "name": "Output",
-       "f1": -0.12,
-       "f2": -0.12,
-       "delta": 0
+       "f1": -0.2,
+       "f2": -0.16,
+       "delta": -0.03
       },
       {
        "name": "Grappling",
-       "f1": -0.22,
-       "f2": -0.46,
-       "delta": 0.24
+       "f1": -0.36,
+       "f2": -0.62,
+       "delta": 0.26
       },
       {
        "name": "Wrestling Def",
-       "f1": 0.19,
-       "f2": -0.52,
-       "delta": 0.71
+       "f1": 0.31,
+       "f2": -0.71,
+       "delta": 1.02
       },
       {
        "name": "Cardio",
@@ -3245,40 +3245,40 @@
     "styleProfiles": [
      {
       "name": "Pressure",
-      "f1": 0.5,
-      "f2": 0.5
+      "f1": 0.49,
+      "f2": 0.49
      },
      {
       "name": "Counter",
-      "f1": 0.55,
-      "f2": 0.57
+      "f1": 0.58,
+      "f2": 0.59
      },
      {
       "name": "Wrestler",
-      "f1": 0.46,
-      "f2": 0.43
+      "f1": 0.44,
+      "f2": 0.41
      },
      {
       "name": "Finisher",
-      "f1": 0.59,
-      "f2": 0.66
+      "f1": 0.65,
+      "f2": 0.71
      },
      {
       "name": "Early-Finish Score",
-      "f1": 0.8,
-      "f2": 0.88
+      "f1": 0.82,
+      "f2": 0.91
      },
      {
       "name": "Early Vulnerability",
-      "f1": 0.32,
+      "f1": 0.3,
       "f2": 0.42
      }
     ],
     "modifiers": [
      {
       "name": "Trust factor (minutes-based)",
-      "f1": "0.305 (21.4 min)",
-      "f2": "0.555 (38.9 min)"
+      "f1": "0.500 (21.4 min)",
+      "f2": "0.750 (38.9 min)"
      },
      {
       "name": "Decision trust",
@@ -3309,37 +3309,37 @@
     "matchupEdges": [
      {
       "name": "Decision edge",
-      "value": "+0.460",
+      "value": "+0.592",
       "reads": "Toward Yannis"
      },
      {
       "name": "KO threat — Yannis",
-      "value": "+0.551",
+      "value": "+0.716",
       "reads": "Above-avg"
      },
      {
       "name": "KO threat — Wellmaker",
-      "value": "+0.650",
+      "value": "+0.786",
       "reads": "Above-avg"
      },
      {
       "name": "Sub threat — Yannis",
-      "value": "+0.142",
+      "value": "+0.128",
       "reads": "Near avg"
      },
      {
       "name": "Sub threat — Wellmaker",
-      "value": "-0.549",
+      "value": "-0.756",
       "reads": "Below-avg"
      },
      {
       "name": "Ground % of fight",
-      "value": "22.6%",
+      "value": "23.2%",
       "reads": "Mostly standing"
      },
      {
       "name": "Standing % of fight",
-      "value": "77.4%",
+      "value": "76.8%",
       "reads": ""
      },
      {
@@ -3349,7 +3349,7 @@
      },
      {
       "name": "GBM P(Yannis wins)",
-      "value": "62.9% calibrated  (HT 66.8%)",
+      "value": "63.8% calibrated  (HT 69.6%)",
       "reads": ""
      }
     ],
@@ -3372,13 +3372,13 @@
      }
     ],
     "matchupAnalysis": [
-     "Yannis 62.9% at featherweight; the hand-tuned layer has him at 66.8%. Both are mostly bantamweights with one featherweight fight each, Wellmaker's being a decision loss to Ethyn Ewing (also on this card). Elo is the largest driver, Yannis 1509 over 3 fights to Wellmaker's 1380 over 6 (129 points), then the hand-tuned view and Wellmaker's more volatile record. The pre-UFC record pulls toward Wellmaker (7-0, to Yannis's 9-3).",
-     "Wellmaker has lost three straight: the Ewing decision, a second-round submission by Juan Diaz in May and a second-round knockout by Otari Tanzilovi in October. His power reads +0.70, but his wrestling defence (-0.52) and grappling (-0.46) are below average. Yannis has 21 UFC minutes (trust 0.31): submitted by Austin Bashi in round one, a first-round knockout of Jamie Siraj in April, then a decision loss to Marcus McGhee in June. His composites stay near average, power +0.25.",
-     "Yannis by KO is 31.1%, Yannis by decision 27.5%, Wellmaker by decision 19.1%, Wellmaker by KO 14.0%; submissions 4.2% (Yannis) and 4.1%. 46.6% go the distance. Finish risk by round: 32.4%, 15.0%, 6.0%. O/U: Over 1.5 60.7%, Over 2.5 49.7%."
+     "Yannis 63.8% at featherweight; the hand-tuned layer has him at 69.6%. Both trusts are user overrides: Yannis 0.50 (computed 0.31 from 21 UFC minutes) and Wellmaker 0.75 (computed 0.56). Both are mostly bantamweights with one featherweight fight each, Wellmaker's being a decision loss to Ethyn Ewing (also on this card). Elo is the largest driver, Yannis 1509 over 3 fights to Wellmaker's 1380 over 6 (129 points), then the hand-tuned view and Wellmaker's more volatile record. The pre-UFC record pulls toward Wellmaker (7-0, to Yannis's 9-3).",
+     "Wellmaker has lost three straight: the Ewing decision, a second-round submission by Juan Diaz in May and a second-round knockout by Otari Tanzilovi in October. At his override his power reads +0.95, but his wrestling defence (-0.71) and grappling (-0.62) are well below average and his chin is -0.38. Yannis was submitted by Austin Bashi in round one, knocked out Jamie Siraj in round one in April, then lost a decision to Marcus McGhee in June. At his override he reads power +0.40, wrestling defence +0.31 and chin +0.24.",
+     "Yannis by KO is 31.6%, Yannis by decision 27.7%, Wellmaker by decision 18.8%, Wellmaker by KO 13.7%; submissions 4.4% (Yannis) and 3.8%. 46.5% go the distance. Finish risk by round: 32.5%, 15.0%, 6.0%. O/U: Over 1.5 60.6%, Over 2.5 49.6%."
     ],
     "synopsis": {
      "lean": "John Yannis",
-     "body": "62.9%. Elo (129 points) and Wellmaker's three straight losses outweigh Wellmaker's unbeaten pre-UFC record. A Yannis knockout (31.1%) is the likeliest ending."
+     "body": "63.8% (trust overrides 0.50 / 0.75). Elo (129 points) and Wellmaker's three straight losses outweigh Wellmaker's unbeaten pre-UFC record. A Yannis knockout (31.6%) is the likeliest ending."
     }
    }
   }
